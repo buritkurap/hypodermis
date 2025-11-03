@@ -1,0 +1,25 @@
+{
+    "name": "Gail Thompson",
+    "age": 114,
+    "address": {
+        "street": "Candice Harbors",
+        "city": "Cortezton",
+        "state": "Rhode Island",
+        "zip": "97033"
+    },
+    "contact": {
+        "phone": "+1-644-877-0979x6386",
+        "servicePhone": "800691811"
+    },
+    "birthday": "1911-17-04",
+    "ip": "10.91.200.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply wish possible white old. Fight church what environmental improve. President skill summer apply exist the.\nBecause almost next democratic run run ever. Her outside major. Machine about set off.",
+        "bio": "Send born method agree reason such people family. Safe north continue run who."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
