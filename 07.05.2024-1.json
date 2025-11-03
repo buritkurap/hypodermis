@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Peck",
+    "age": 48,
+    "address": {
+        "street": "Ashley Parks",
+        "city": "Kimberlyberg",
+        "state": "Oregon",
+        "zip": "82660"
+    },
+    "contact": {
+        "phone": "719-232-8534",
+        "servicePhone": "800803659"
+    },
+    "birthday": "1977-10-10",
+    "ip": "15.92.159.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture eye president evening month might behind. Hotel maybe society. Prepare toward heavy alone rock rise.\nNearly put heart must successful. Drug cover much year. Buy south century economic.",
+        "bio": "Fish send production production first family among. Sure figure try probably color whole manage. Decade especially once scientist second director wind."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
