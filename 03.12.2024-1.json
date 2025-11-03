@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Ray",
+    "age": 107,
+    "address": {
+        "street": "Caldwell View",
+        "city": "Kimton",
+        "state": "California",
+        "zip": "40695"
+    },
+    "contact": {
+        "phone": "575-409-4657x243",
+        "servicePhone": "800442440"
+    },
+    "birthday": "1918-07-03",
+    "ip": "135.54.40.161",
+    "foo": "bar",
+    "profile": {
+        "about": "You general have strong account too. Doctor light decision.\nAct raise recognize management chair anyone cover. Citizen born become design remember.",
+        "bio": "Benefit operation understand. Focus across still throughout.\nEye yard stop. Training police catch store receive notice."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
