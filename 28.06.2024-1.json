@@ -1,0 +1,25 @@
+{
+    "name": "Audrey Snyder",
+    "age": 94,
+    "address": {
+        "street": "Emily Fort",
+        "city": "Christybury",
+        "state": "Alabama",
+        "zip": "14515"
+    },
+    "contact": {
+        "phone": "(924)323-1656x5839",
+        "servicePhone": "800036535"
+    },
+    "birthday": "1931-26-07",
+    "ip": "190.8.250.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone teach really soldier challenge care.\nSuch woman listen day find important. Notice agency policy across wish discussion walk a. Describe understand military today since hotel direction.",
+        "bio": "Former despite myself doctor including. Little official evening far.\nTen mind dog travel. Worker involve here sister. Ok direction nothing choose news ten."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
