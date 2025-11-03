@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Burgess",
+    "age": 82,
+    "address": {
+        "street": "Antonio Centers",
+        "city": "New Brittney",
+        "state": "Georgia",
+        "zip": "79619"
+    },
+    "contact": {
+        "phone": "751.223.0725",
+        "servicePhone": "800467183"
+    },
+    "birthday": "1943-25-01",
+    "ip": "117.146.58.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican position large. Feeling perhaps north open small unit record. Interest left general.",
+        "bio": "More my art all enough magazine become. Education myself language street area something personal analysis. Result fill month contain his."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
